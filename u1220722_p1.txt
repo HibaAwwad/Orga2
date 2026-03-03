@@ -1,0 +1,92 @@
+Hiba Awwad
+1220722
+Part 1 
+
+Q1. 
+
+find / -type d > directories.txt 2> errors.txt
+vi directories.txt
+vi errors.txt
+
+Q2.
+vi forever 
+chmod +x forever 
+./forever
+cat out 
+
+Q3.
+./forever
+vi out 
+
+Q4.
+./forever 
+ctrl+z
+bg
+jobs
+ps
+fg
+
+Q5.
+./forever &
+jobs
+kill %4
+jobs
+./forever &
+jobs
+kill 4418
+jobs
+
+Q6.
+./forever &
+jobs 
+kill -STOP 4776 
+jobs
+bg %4
+
+Q7.
+./forever &
+./forever &
+./forever &
+pkill -f forever
+
+Q8. 
+sudo apt-get update
+sudo apt-get install ksh
+ 
+Answer:- 
+myprj2var=project
+export myprj2var
+ksh
+echo $myprj2var
+
+Q9.
+mkdir ~/Prj2
+export PATH=~/Prj2:$PATH
+export PATH=$PATH:~/Prj2
+echo $PATH
+
+
+Q10
+The nice command is used when we start a new program with a certain priority(set priority at the start) 
+ command --> nice -n 9 ./forever
+
+The renice command is used to change the priority of a program that is already running(chang priority later ) command--> renice 4 -p 4776
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

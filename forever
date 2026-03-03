@@ -1,0 +1,8 @@
+while true 
+do 
+
+  echo hi student > out
+
+
+sleep 2
+done 

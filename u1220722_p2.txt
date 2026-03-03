@@ -1,0 +1,46 @@
+Hiba Awwad
+1220722
+Part 2
+
+Q1.
+cat mypasswd | grep -i ':hamed_' | grep '/bin/ksh' | cut -d: -f1
+
+Q2.
+cat mypasswd | grep -i 'comp322' | sort -t: -k3,3nr | cut -d: -f5 | cut -d_ -f2 | uniq
+
+Q3.
+cat mypasswd | grep '/bin/sh' | cut -d: -f5 | tr '_' ' ' > sh_passwd
+
+Q4.
+head -n 15 mypasswd | tail -n 6 | cut -d: -f5 | tr '_' ' ' | sort
+
+Q5.
+cut -d: -f5 mypasswd | grep -i '_[^_]*[nm]$' | cut -d_ -f1 | sort -f | uniq -i -u > mnSorted.txt
+
+Q6.
+grep -v '/bin/ksh' mypasswd | cut -d: -f5 | tr '_' ' ' | tr "a-z" "A-Z" | sort -r
+
+Q7.
+grep '^u115' mypasswd | sort -t: -k3,3n | cut -d: -f5 | cut -d_ -f1
+
+Q8.
+grep -L 'passwd' /etc/* | less
+
+Q9.
+ls /etc/*.conf 2>/dev/null | wc -l
+
+Q10.
+grep 'sh$' /etc/passwd | cut -d: -f5 | while read full_name; do first_letter=$(echo "$full_name" | cut -d' ' -f1 | cut -c1); last_letter=$(echo "$full_name" | cut -d' ' -f2 | cut -c1); echo "${first_letter}${last_letter}" | tr 'a-z' 'A-Z'; done
+
+
+
+
+
+
+
+
+
+
+
+
+
